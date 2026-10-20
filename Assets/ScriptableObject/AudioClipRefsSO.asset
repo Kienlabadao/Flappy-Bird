@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d15a78a1046a2b4d8f1f56ee81e0ed7, type: 3}
+  m_Name: AudioClipRefsSO
+  m_EditorClassIdentifier: Assembly-CSharp::AudioClipRefsSO
+  flap: {fileID: 8300000, guid: 9c961b5726c0c9e448dc41523443505d, type: 3}
+  hit: {fileID: 8300000, guid: d341c8a171765d048b30efdabc1ed274, type: 3}
+  fall: {fileID: 8300000, guid: 513fc08ac16415749b45a4194f2e80a2, type: 3}
+  screenSwoosh: {fileID: 8300000, guid: 3c959d99453d0204b827d518413a5afc, type: 3}
+  score: {fileID: 8300000, guid: 2d0edd5fcb6324e49b702dd01cf18905, type: 3}

@@ -1,70 +1,85 @@
 using UnityEngine;
+using UnityEngine.Pool;
 
 public class PipeManager : MonoBehaviour {
+    public static PipeManager Instance { get; private set; }
+
+    [SerializeField] private Transform pipeGroupPrefab;
     [SerializeField] private Transform pipePrefab;
-    [SerializeField] private float pipeMinHeight = 3f;
-    [SerializeField] private float gapSize = 2f;
+    [SerializeField] private Transform pipeDespawnPoint;
+    [SerializeField] private Transform pipeParent;
+    [SerializeField] private float pipeMinHeight = 2.8f;
+    [SerializeField] private float gapHeight = 2.5f;
     [SerializeField] private float spawnOffsetX = 1f;
-    [SerializeField] private float spawnPipeTimerMax = 5f;
+    [SerializeField] private float spawnPipeTimerMax = 0.8f;
+    [SerializeField] private int pipePoolDefaultCapacity = 7;
+    [SerializeField] private int pipePoolMaxSize = 15;
 
     private Vector2 worldBottomRightPosition;
     private Vector2 worldTopRightPosition;
+    private float pipeSpawnPositionX;
     private float totalPipeHeight;
     private float spawnPipeTimer;
+    private ObjectPool<PipeGroup> pipeGroupPool;
 
     private void Awake() {
+        if (Instance != null) {
+            Debug.LogError("There is more than one PipeManager instance!");
+        }
+        Instance = this;
+
         worldBottomRightPosition = Camera.main.ViewportToWorldPoint(
             new Vector3(1f, 0f, Camera.main.nearClipPlane)
         );
         worldTopRightPosition = Camera.main.ViewportToWorldPoint(
             new Vector3(1f, 1f, Camera.main.nearClipPlane)
         );
-        totalPipeHeight = Mathf.Abs(worldBottomRightPosition.y - worldTopRightPosition.y) - gapSize;
+        totalPipeHeight = Mathf.Abs(worldBottomRightPosition.y - worldTopRightPosition.y) - gapHeight;
+        pipeSpawnPositionX = worldBottomRightPosition.x + spawnOffsetX;
+
+        pipeGroupPool = new ObjectPool<PipeGroup>(
+            createFunc: () => {
+                Transform pipeGroupTransform = Instantiate(pipeGroupPrefab, pipeParent);
+                return pipeGroupTransform.GetComponent<PipeGroup>();
+            },
+            actionOnGet: pipeGroup => pipeGroup.gameObject.SetActive(true),
+            actionOnRelease: pipeGroup => pipeGroup.gameObject.SetActive(false),
+            actionOnDestroy: pipeGroup => {
+                if (Application.isPlaying) {
+                    Destroy(pipeGroup);
+                } else {
+                    DestroyImmediate(pipeGroup);
+                }
+            },
+            collectionCheck: true,
+            defaultCapacity: pipePoolDefaultCapacity,
+            maxSize: pipePoolMaxSize
+        );
     }
 
     private void Update() {
-        spawnPipeTimer -= Time.deltaTime;
+        if (GameManager.Instance.IsGamePlaying()) {
+            spawnPipeTimer -= Time.deltaTime;
 
-        if (spawnPipeTimer <= 0) {
-            spawnPipeTimer = spawnPipeTimerMax;
+            if (spawnPipeTimer <= 0) {
+                spawnPipeTimer = spawnPipeTimerMax;
 
-            SpawnPipes();
+                SpawnPipeGroup();
+            }
         }
     }
 
-    private void SpawnPipes() {
-        float pipeBottomHeight = Random.Range(pipeMinHeight, totalPipeHeight - pipeMinHeight);
-        float pipeTopHeight = totalPipeHeight - pipeBottomHeight;
+    private void SpawnPipeGroup() {
+        PipeGroup pipeGroup = pipeGroupPool.Get();
 
-        SpawnPipeBottom(pipeBottomHeight);
-        SpawnPipeTop(pipeTopHeight);
-    }
-
-    private Pipe SpawnPipeBottom(float pipeHeight) {
-        float spawnPositionX = worldBottomRightPosition.x + spawnOffsetX;
-        float spawnPositionY = worldBottomRightPosition.y + (pipeHeight / 2);
-        Vector2 spawnPosition = new Vector2(spawnPositionX, spawnPositionY);
-
-        return SpawnPipe(spawnPosition, pipeHeight);
-    }
-
-    private Pipe SpawnPipeTop(float pipeHeight) {
-        float spawnPositionX = worldTopRightPosition.x + spawnOffsetX;
-        float spawnPositionY = worldTopRightPosition.y - (pipeHeight / 2);
-        Vector2 spawnPosition = new Vector2(spawnPositionX, spawnPositionY);
-
-        Pipe pipe = SpawnPipe(spawnPosition, pipeHeight);
-        pipe.transform.rotation = Quaternion.Euler(180f, 0f, 0f);
-
-        return pipe;
-    }
-
-    private Pipe SpawnPipe(Vector2 spawnPosition, float pipeHeight) {
-        Transform pipeTransform = Instantiate(pipePrefab, new Vector3(spawnPosition.x, spawnPosition.y), Quaternion.identity);
-        Pipe pipe = pipeTransform.GetComponent<Pipe>();
-
-        pipe.SetHeight(pipeHeight);
-
-        return pipe;
+        pipeGroup.Initialize(
+            pipeSpawnPositionX,
+            totalPipeHeight,
+            gapHeight,
+            pipeMinHeight,
+            pipeDespawnPoint,
+            pipePrefab,
+            () => pipeGroupPool.Release(pipeGroup)
+        );
     }
 }
