@@ -43,7 +43,7 @@ public class PipeGroup : MonoBehaviour {
     }
 
     private void GameManager_OnStateChanged(object sender, EventArgs e) {
-        if (GameManager.Instance.IsGameOver()) {
+        if (!GameManager.Instance.IsGamePlaying()) {
             pipeBottom?.DisableCollider();
             pipeTop?.DisableCollider();
         }

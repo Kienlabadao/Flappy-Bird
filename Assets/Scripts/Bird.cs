@@ -46,7 +46,7 @@ public class Bird : MonoBehaviour {
     }
 
     private void GameInput_OnFlyAction(object sender, System.EventArgs e) {
-        if (!GameManager.Instance.IsGameOver()) {
+        if (GameManager.Instance.IsWaitingToStart() || GameManager.Instance.IsGamePlaying()) {
             rigidbody2D.linearVelocity = Vector2.up * flyPower;
 
             OnBirdFlapped?.Invoke(this, EventArgs.Empty);

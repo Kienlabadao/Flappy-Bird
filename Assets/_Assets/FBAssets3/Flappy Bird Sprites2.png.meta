@@ -1,0 +1,2199 @@
+fileFormatVersion: 2
+guid: 986473789b6b27c438d2362eeaaf6919
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8369791977101919431
+    second: Flappy Bird Sprites2_0
+  - first:
+      213: -4832660839787353442
+    second: Flappy Bird Sprites2_1
+  - first:
+      213: -7153528132275301880
+    second: Flappy Bird Sprites2_2
+  - first:
+      213: 7591457556100692608
+    second: Flappy Bird Sprites2_3
+  - first:
+      213: 3786883915681707202
+    second: Flappy Bird Sprites2_4
+  - first:
+      213: 2234066160742926837
+    second: Flappy Bird Sprites2_5
+  - first:
+      213: 6662664411917610685
+    second: Flappy Bird Sprites2_6
+  - first:
+      213: -6606849606749982239
+    second: Flappy Bird Sprites2_7
+  - first:
+      213: 1231470858428596639
+    second: Flappy Bird Sprites2_8
+  - first:
+      213: 7852419569416520268
+    second: Flappy Bird Sprites2_9
+  - first:
+      213: 1715723260503205420
+    second: Flappy Bird Sprites2_10
+  - first:
+      213: -6811172470994019342
+    second: Flappy Bird Sprites2_11
+  - first:
+      213: -914547855008485042
+    second: Flappy Bird Sprites2_12
+  - first:
+      213: 9086851757416812175
+    second: Flappy Bird Sprites2_13
+  - first:
+      213: -1212980375231829762
+    second: Flappy Bird Sprites2_14
+  - first:
+      213: 1050708039672851290
+    second: Flappy Bird Sprites2_15
+  - first:
+      213: 8999370840948382323
+    second: Flappy Bird Sprites2_16
+  - first:
+      213: -5868166343969310855
+    second: Flappy Bird Sprites2_17
+  - first:
+      213: -4017002062751855073
+    second: Flappy Bird Sprites2_18
+  - first:
+      213: 2766560229667502975
+    second: Flappy Bird Sprites2_19
+  - first:
+      213: 9221935199232276222
+    second: Flappy Bird Sprites2_20
+  - first:
+      213: -5899909460886421959
+    second: Flappy Bird Sprites2_21
+  - first:
+      213: -7937435576573983690
+    second: Flappy Bird Sprites2_22
+  - first:
+      213: 8927880052507372025
+    second: Flappy Bird Sprites2_23
+  - first:
+      213: 4554382222388931311
+    second: Flappy Bird Sprites2_24
+  - first:
+      213: 4655370334942332584
+    second: Flappy Bird Sprites2_25
+  - first:
+      213: 5850417072829307143
+    second: Flappy Bird Sprites2_26
+  - first:
+      213: 2980170636593336940
+    second: Flappy Bird Sprites2_27
+  - first:
+      213: 8017418617819598418
+    second: Flappy Bird Sprites2_28
+  - first:
+      213: -9052691552428277596
+    second: Flappy Bird Sprites2_29
+  - first:
+      213: 3082227470727198213
+    second: Flappy Bird Sprites2_30
+  - first:
+      213: 9086848486637150958
+    second: Flappy Bird Sprites2_31
+  - first:
+      213: -5240158711666605079
+    second: Flappy Bird Sprites2_32
+  - first:
+      213: 2607673577407163726
+    second: Flappy Bird Sprites2_33
+  - first:
+      213: 2089815250426232013
+    second: Flappy Bird Sprites2_34
+  - first:
+      213: 8339471849090340114
+    second: Flappy Bird Sprites2_35
+  - first:
+      213: 870174408167044511
+    second: Flappy Bird Sprites2_36
+  - first:
+      213: 6882657796405688187
+    second: Flappy Bird Sprites2_37
+  - first:
+      213: 1205427722137712534
+    second: Flappy Bird Sprites2_38
+  - first:
+      213: -1879015523951268019
+    second: Flappy Bird Sprites2_39
+  - first:
+      213: -4581896221502095734
+    second: Flappy Bird Sprites2_40
+  - first:
+      213: -949491162569533950
+    second: Flappy Bird Sprites2_41
+  - first:
+      213: 162985456303253929
+    second: Flappy Bird Sprites2_42
+  - first:
+      213: 8021795525909327957
+    second: Flappy Bird Sprites2_43
+  - first:
+      213: 5312392484948077237
+    second: Flappy Bird Sprites2_44
+  - first:
+      213: 5177955414531114351
+    second: Flappy Bird Sprites2_45
+  - first:
+      213: -7460068426169467422
+    second: Flappy Bird Sprites2_46
+  - first:
+      213: 4138272051599332968
+    second: Flappy Bird Sprites2_47
+  - first:
+      213: 8267553220971761550
+    second: Flappy Bird Sprites2_48
+  - first:
+      213: 3675128335980944867
+    second: Flappy Bird Sprites2_49
+  - first:
+      213: -7008769068082340376
+    second: Flappy Bird Sprites2_50
+  - first:
+      213: 1886469643265949097
+    second: Flappy Bird Sprites2_51
+  - first:
+      213: -6478007800200755199
+    second: Flappy Bird Sprites2_52
+  - first:
+      213: -1989331462589031598
+    second: Flappy Bird Sprites2_53
+  - first:
+      213: 7849109962603718490
+    second: Flappy Bird Sprites2_54
+  - first:
+      213: 9116548403487756572
+    second: Flappy Bird Sprites2_55
+  - first:
+      213: 929820790295763269
+    second: Flappy Bird Sprites2_56
+  - first:
+      213: 1431823936868556402
+    second: Flappy Bird Sprites2_57
+  - first:
+      213: 5977997503305482155
+    second: Flappy Bird Sprites2_58
+  - first:
+      213: -260240041848656191
+    second: Flappy Bird Sprites2_59
+  - first:
+      213: 5204301512872388250
+    second: Flappy Bird Sprites2_60
+  - first:
+      213: 8103644635982869919
+    second: Flappy Bird Sprites2_61
+  - first:
+      213: -5235464923150348049
+    second: Flappy Bird Sprites2_62
+  - first:
+      213: 9156453554598966670
+    second: Flappy Bird Sprites2_63
+  - first:
+      213: 1573521206056094837
+    second: Flappy Bird Sprites2_64
+  - first:
+      213: -3114563277199041985
+    second: Flappy Bird Sprites2_65
+  - first:
+      213: -4305798018261553278
+    second: Flappy Bird Sprites2_66
+  - first:
+      213: -8044418573764362830
+    second: Flappy Bird Sprites2_67
+  - first:
+      213: 1321388693516250156
+    second: Flappy Bird Sprites2_68
+  - first:
+      213: 7087149915131516737
+    second: Flappy Bird Sprites2_69
+  - first:
+      213: 593651129445217629
+    second: Flappy Bird Sprites2_70
+  - first:
+      213: -6992128570354103109
+    second: Flappy Bird Sprites2_71
+  - first:
+      213: -7445474592050867643
+    second: Flappy Bird Sprites2_72
+  - first:
+      213: 102286808605118609
+    second: Flappy Bird Sprites2_73
+  - first:
+      213: -6200993650921103051
+    second: Flappy Bird Sprites2_74
+  - first:
+      213: -2762872661206254778
+    second: Flappy Bird Sprites2_75
+  - first:
+      213: -7217677517692229885
+    second: Flappy Bird Sprites2_76
+  - first:
+      213: -2164494158762074966
+    second: Flappy Bird Sprites2_77
+  - first:
+      213: 3278617308484247677
+    second: Flappy Bird Sprites2_78
+  - first:
+      213: 9075478925453157673
+    second: Flappy Bird Sprites2_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 511
+        width: 289
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c403174579772470800000000000000
+      internalID: 8369791977101919431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_1
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 511
+        width: 290
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9aa88c1290feecb0800000000000000
+      internalID: -4832660839787353442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_2
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 911
+        width: 338
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80297f0901099bc90800000000000000
+      internalID: -7153528132275301880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_3
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 975
+        width: 76
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a36de0d664a5960800000000000000
+      internalID: 7591457556100692608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_4
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 1003
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c439d78bd6bd8430800000000000000
+      internalID: 3786883915681707202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_5
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 979
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f98dcb265ff00f10800000000000000
+      internalID: 2234066160742926837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_6
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 943
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe6cf97bf9867c50800000000000000
+      internalID: 6662664411917610685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_7
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 951
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1fc398941cf44a0800000000000000
+      internalID: -6606849606749982239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_8
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 911
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91c1eb9830171110800000000000000
+      internalID: 1231470858428596639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_9
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 919
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42c5669ef569fc60800000000000000
+      internalID: 7852419569416520268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_10
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 845
+        width: 198
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c262b2317397fc710800000000000000
+      internalID: 1715723260503205420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_11
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 853
+        width: 206
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb5b7a89bad971a0800000000000000
+      internalID: -6811172470994019342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_12
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 867
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41bf14429fde43f0800000000000000
+      internalID: -914547855008485042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_13
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 845
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e8677778bfa1e70800000000000000
+      internalID: 9086851757416812175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_14
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 817
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef869ce76c0aa2fe0800000000000000
+      internalID: -1212980375231829762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_15
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 793
+        width: 180
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5be85b256dd49e00800000000000000
+      internalID: 1050708039672851290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_16
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 827
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a9cb0691034ec70800000000000000
+      internalID: 8999370840948382323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_17
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 827
+        width: 56
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9777ec01dc5109ea0800000000000000
+      internalID: -5868166343969310855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_18
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 827
+        width: 40
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e0aab28edb048c0800000000000000
+      internalID: -4017002062751855073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_19
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 813
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7bfd0bfedbc46620800000000000000
+      internalID: 2766560229667502975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_20
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 809
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef639eb2435eaff70800000000000000
+      internalID: 9221935199232276222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_21
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 789
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ef5e8ba9f4f1ea0800000000000000
+      internalID: -5899909460886421959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_22
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 719
+        width: 118
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63482ceb56098d190800000000000000
+      internalID: -7937435576573983690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_23
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 719
+        width: 118
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f96ff61b9336eb70800000000000000
+      internalID: 8927880052507372025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_24
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 757
+        width: 44
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feaa8d8408a643f30800000000000000
+      internalID: 4554382222388931311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_25
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 771
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6012887a23b9040800000000000000
+      internalID: 4655370334942332584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_26
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 743
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7091fd5b45bd03150800000000000000
+      internalID: 5850417072829307143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_27
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 771
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6212348761bb5920800000000000000
+      internalID: 2980170636593336940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_28
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 757
+        width: 44
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e8dba31c7934f60800000000000000
+      internalID: 8017418617819598418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_29
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 711
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0455c0ff06e5280800000000000000
+      internalID: -9052691552428277596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_30
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 711
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50635a5ed8546ca20800000000000000
+      internalID: 3082227470727198213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_31
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 667
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2adcded88fa1e70800000000000000
+      internalID: 9086848486637150958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_32
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 667
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e381705a673747b0800000000000000
+      internalID: -5240158711666605079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_33
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 667
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4da6877d41503420800000000000000
+      internalID: 2607673577407163726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_34
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 667
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc79dfd5e3800d10800000000000000
+      internalID: 2089815250426232013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_35
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 619
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215566b5671cbb370800000000000000
+      internalID: 8339471849090340114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_36
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 619
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95be6b830b731c00800000000000000
+      internalID: 870174408167044511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_37
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 619
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b777559cccc148f50800000000000000
+      internalID: 6882657796405688187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_38
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 619
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6973d6c602a8ab010800000000000000
+      internalID: 1205427722137712534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_39
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 579
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4fa07f16556ce5e0800000000000000
+      internalID: -1879015523951268019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_40
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 591
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8eb9a799a5d960c0800000000000000
+      internalID: -4581896221502095734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_41
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 543
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2069ba971dab2d2f0800000000000000
+      internalID: -949491162569533950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_42
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 519
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9a282b86a034200800000000000000
+      internalID: 162985456303253929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_43
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 389
+        width: 232
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550b4ae8784235f60800000000000000
+      internalID: 8021795525909327957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_44
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 463
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bae8cc91d869b940800000000000000
+      internalID: 5312392484948077237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_45
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 415
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6500f9f30bcbd740800000000000000
+      internalID: 5177955414531114351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_46
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 383
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2edbf02aa43887890800000000000000
+      internalID: -7460068426169467422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_47
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 391
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866518361881e6930800000000000000
+      internalID: 4138272051599332968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 57
+        width: 53
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f88a1e9df3cb270800000000000000
+      internalID: 8267553220971761550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_49
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 57
+        width: 54
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eddd1affbda00330800000000000000
+      internalID: 3675128335980944867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_50
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 57
+        width: 54
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8edd438aaa9dbbe90800000000000000
+      internalID: -7008769068082340376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_51
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 57
+        width: 54
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9adbc6645261e2a10800000000000000
+      internalID: 1886469643265949097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_52
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 341
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10803d84a3e7916a0800000000000000
+      internalID: -6478007800200755199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_53
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 363
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b5fdf13997464e0800000000000000
+      internalID: -1989331462589031598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_54
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 335
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5769f3bce3adec60800000000000000
+      internalID: 7849109962603718490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_55
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 289
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11da8fa87c748e70800000000000000
+      internalID: 9116548403487756572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_56
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 311
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5491a56151367ec00800000000000000
+      internalID: 929820790295763269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_57
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 293
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e93f1d84cded310800000000000000
+      internalID: 1431823936868556402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_58
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 281
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baff1b47e0d16f250800000000000000
+      internalID: 5977997503305482155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_59
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 237
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce274d8f01736cf0800000000000000
+      internalID: -260240041848656191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_60
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 259
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9669c207a4693840800000000000000
+      internalID: 5204301512872388250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_61
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 241
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9532c98cdde57070800000000000000
+      internalID: 8103644635982869919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_62
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 227
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe01b9d1464e757b0800000000000000
+      internalID: -5235464923150348049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_63
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 185
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85fb34bef1421f70800000000000000
+      internalID: 9156453554598966670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_64
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 207
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c8485333546d510800000000000000
+      internalID: 1573521206056094837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_65
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 189
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a13187339d6c4d0800000000000000
+      internalID: -3114563277199041985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_66
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 133
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f60f6f38bbe34c0800000000000000
+      internalID: -4305798018261553278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_67
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 155
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd7836adeb7c5090800000000000000
+      internalID: -8044418573764362830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_68
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 137
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ce0470404865210800000000000000
+      internalID: 1321388693516250156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_69
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 73
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1479a596c4d9a5260800000000000000
+      internalID: 7087149915131516737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_70
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 77
+        width: 18
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5577139e821d3800800000000000000
+      internalID: 593651129445217629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_71
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 25
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc0f247c18f6fe90800000000000000
+      internalID: -6992128570354103109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_72
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 49
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5429c9c6e4c5ca890800000000000000
+      internalID: -7445474592050867643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_73
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 17
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190dd1c7f456b6100800000000000000
+      internalID: 102286808605118609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_74
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 17
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5312566f025a1f9a0800000000000000
+      internalID: -6200993650921103051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_75
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 17
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64bb925f3fd48a9d0800000000000000
+      internalID: -2762872661206254778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_76
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 17
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307a1aed988a5db90800000000000000
+      internalID: -7217677517692229885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_77
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 25
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac1494d70c26f1e0800000000000000
+      internalID: -2164494158762074966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_78
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 7
+        width: 34
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70a6aa321dff7d20800000000000000
+      internalID: 3278617308484247677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flappy Bird Sprites2_79
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925ed2eaff392fd70800000000000000
+      internalID: 9075478925453157673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 17590ed68a3541248929e3c6044049ce
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Flappy Bird Sprites2_0: 8369791977101919431
+      Flappy Bird Sprites2_1: -4832660839787353442
+      Flappy Bird Sprites2_10: 1715723260503205420
+      Flappy Bird Sprites2_11: -6811172470994019342
+      Flappy Bird Sprites2_12: -914547855008485042
+      Flappy Bird Sprites2_13: 9086851757416812175
+      Flappy Bird Sprites2_14: -1212980375231829762
+      Flappy Bird Sprites2_15: 1050708039672851290
+      Flappy Bird Sprites2_16: 8999370840948382323
+      Flappy Bird Sprites2_17: -5868166343969310855
+      Flappy Bird Sprites2_18: -4017002062751855073
+      Flappy Bird Sprites2_19: 2766560229667502975
+      Flappy Bird Sprites2_2: -7153528132275301880
+      Flappy Bird Sprites2_20: 9221935199232276222
+      Flappy Bird Sprites2_21: -5899909460886421959
+      Flappy Bird Sprites2_22: -7937435576573983690
+      Flappy Bird Sprites2_23: 8927880052507372025
+      Flappy Bird Sprites2_24: 4554382222388931311
+      Flappy Bird Sprites2_25: 4655370334942332584
+      Flappy Bird Sprites2_26: 5850417072829307143
+      Flappy Bird Sprites2_27: 2980170636593336940
+      Flappy Bird Sprites2_28: 8017418617819598418
+      Flappy Bird Sprites2_29: -9052691552428277596
+      Flappy Bird Sprites2_3: 7591457556100692608
+      Flappy Bird Sprites2_30: 3082227470727198213
+      Flappy Bird Sprites2_31: 9086848486637150958
+      Flappy Bird Sprites2_32: -5240158711666605079
+      Flappy Bird Sprites2_33: 2607673577407163726
+      Flappy Bird Sprites2_34: 2089815250426232013
+      Flappy Bird Sprites2_35: 8339471849090340114
+      Flappy Bird Sprites2_36: 870174408167044511
+      Flappy Bird Sprites2_37: 6882657796405688187
+      Flappy Bird Sprites2_38: 1205427722137712534
+      Flappy Bird Sprites2_39: -1879015523951268019
+      Flappy Bird Sprites2_4: 3786883915681707202
+      Flappy Bird Sprites2_40: -4581896221502095734
+      Flappy Bird Sprites2_41: -949491162569533950
+      Flappy Bird Sprites2_42: 162985456303253929
+      Flappy Bird Sprites2_43: 8021795525909327957
+      Flappy Bird Sprites2_44: 5312392484948077237
+      Flappy Bird Sprites2_45: 5177955414531114351
+      Flappy Bird Sprites2_46: -7460068426169467422
+      Flappy Bird Sprites2_47: 4138272051599332968
+      Flappy Bird Sprites2_48: 8267553220971761550
+      Flappy Bird Sprites2_49: 3675128335980944867
+      Flappy Bird Sprites2_5: 2234066160742926837
+      Flappy Bird Sprites2_50: -7008769068082340376
+      Flappy Bird Sprites2_51: 1886469643265949097
+      Flappy Bird Sprites2_52: -6478007800200755199
+      Flappy Bird Sprites2_53: -1989331462589031598
+      Flappy Bird Sprites2_54: 7849109962603718490
+      Flappy Bird Sprites2_55: 9116548403487756572
+      Flappy Bird Sprites2_56: 929820790295763269
+      Flappy Bird Sprites2_57: 1431823936868556402
+      Flappy Bird Sprites2_58: 5977997503305482155
+      Flappy Bird Sprites2_59: -260240041848656191
+      Flappy Bird Sprites2_6: 6662664411917610685
+      Flappy Bird Sprites2_60: 5204301512872388250
+      Flappy Bird Sprites2_61: 8103644635982869919
+      Flappy Bird Sprites2_62: -5235464923150348049
+      Flappy Bird Sprites2_63: 9156453554598966670
+      Flappy Bird Sprites2_64: 1573521206056094837
+      Flappy Bird Sprites2_65: -3114563277199041985
+      Flappy Bird Sprites2_66: -4305798018261553278
+      Flappy Bird Sprites2_67: -8044418573764362830
+      Flappy Bird Sprites2_68: 1321388693516250156
+      Flappy Bird Sprites2_69: 7087149915131516737
+      Flappy Bird Sprites2_7: -6606849606749982239
+      Flappy Bird Sprites2_70: 593651129445217629
+      Flappy Bird Sprites2_71: -6992128570354103109
+      Flappy Bird Sprites2_72: -7445474592050867643
+      Flappy Bird Sprites2_73: 102286808605118609
+      Flappy Bird Sprites2_74: -6200993650921103051
+      Flappy Bird Sprites2_75: -2762872661206254778
+      Flappy Bird Sprites2_76: -7217677517692229885
+      Flappy Bird Sprites2_77: -2164494158762074966
+      Flappy Bird Sprites2_78: 3278617308484247677
+      Flappy Bird Sprites2_79: 9075478925453157673
+      Flappy Bird Sprites2_8: 1231470858428596639
+      Flappy Bird Sprites2_9: 7852419569416520268
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
