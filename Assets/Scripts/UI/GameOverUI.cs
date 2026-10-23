@@ -8,9 +8,20 @@ public class GameOverUI : MonoBehaviour {
     [SerializeField] private TextMeshProUGUI bestScoreText;
     [SerializeField] private Image medalImage;
     [SerializeField] private List<MedalSO> medalSOList;
+    [SerializeField] private Button restartButton;
+    [SerializeField] private Button mainMenuButton;
 
     private void Awake() {
         medalSOList.Sort((medalSO1, medalSO2) => medalSO1.minScore.CompareTo((medalSO2.minScore)));
+
+        restartButton.onClick.AddListener(() => {
+            SoundManager.Instance.PlayScreenSwooshSound();
+
+            SceneLoader.Load(SceneLoader.Scene.GameScene);
+        });
+        mainMenuButton.onClick.AddListener(() => {
+            SceneLoader.Load(SceneLoader.Scene.MainMenuScene);
+        });
     }
 
     private void Start() {

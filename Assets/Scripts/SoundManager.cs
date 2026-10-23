@@ -14,36 +14,35 @@ public class SoundManager : MonoBehaviour {
     private int volume;
 
     private void Awake() {
-        if (Instance != null) {
-            Debug.LogError("There is more than one SoundManager instance!");
+        if (Instance != null && Instance != this) {
+            Destroy(gameObject);
+            return;
         }
+
         Instance = this;
+        DontDestroyOnLoad(gameObject);
 
         volume = defaultVolume;
     }
 
-    private void Start() {
-        Bird.Instance.OnPipePassed += Bird_OnPipePassed;
-        Bird.Instance.OnBirdCrashed += Bird_OnBirdCrashed;
-        Bird.Instance.OnBirdFlapped += Bird_OnBirdFlapped;
-    }
-
-    private void OnDestroy() {
-        Bird.Instance.OnPipePassed -= Bird_OnPipePassed;
-        Bird.Instance.OnBirdCrashed -= Bird_OnBirdCrashed;
-        Bird.Instance.OnBirdFlapped -= Bird_OnBirdFlapped;
-    }
-
-    private void Bird_OnBirdFlapped(object sender, EventArgs e) {
+    public void PlayBirdFlapSound() {
         AudioSource.PlayClipAtPoint(audioClipRefsSO.flap, Camera.main.transform.position, GetVolumeNormalized());
     }
 
-    private void Bird_OnBirdCrashed(object sender, EventArgs e) {
+    public void PlayBirdCrashSound() {
         AudioSource.PlayClipAtPoint(audioClipRefsSO.hit, Camera.main.transform.position, GetVolumeNormalized());
     }
 
-    private void Bird_OnPipePassed(object sender, EventArgs e) {
+    public void PlayScoreSound() {
         AudioSource.PlayClipAtPoint(audioClipRefsSO.score, Camera.main.transform.position, GetVolumeNormalized());
+    }
+
+    public void PlayScreenSwooshSound() {
+        AudioSource.PlayClipAtPoint(audioClipRefsSO.screenSwoosh, Camera.main.transform.position, GetVolumeNormalized());
+    }
+
+    public void PlayBirdFallSound() {
+        AudioSource.PlayClipAtPoint(audioClipRefsSO.fall, Camera.main.transform.position, GetVolumeNormalized());
     }
 
     public void ChangeVolume() {

@@ -27,6 +27,7 @@ public class GameInput : MonoBehaviour {
         playerInputActions.Player.Menu.performed -= Menu_performed;
 
         playerInputActions.Dispose();
+        playerInputActions.Disable();
     }
 
     private void Menu_performed(UnityEngine.InputSystem.InputAction.CallbackContext obj) {
