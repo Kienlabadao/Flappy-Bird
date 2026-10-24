@@ -4,6 +4,7 @@ using UnityEngine;
 public class SoundManager : MonoBehaviour {
     public static SoundManager Instance { get; private set; }
 
+    private const string PLAYER_PREFS_SOUND_EFFECTS_VOLUME = "SoundEffectsVolume";
     private const int MAX_VOLUME = 10;
 
     public event EventHandler OnVolumeChanged;
@@ -22,7 +23,7 @@ public class SoundManager : MonoBehaviour {
         Instance = this;
         DontDestroyOnLoad(gameObject);
 
-        volume = defaultVolume;
+        volume = PlayerPrefs.GetInt(PLAYER_PREFS_SOUND_EFFECTS_VOLUME, defaultVolume);
     }
 
     public void PlayBirdFlapSound() {
@@ -45,8 +46,12 @@ public class SoundManager : MonoBehaviour {
         AudioSource.PlayClipAtPoint(audioClipRefsSO.fall, Camera.main.transform.position, GetVolumeNormalized());
     }
 
-    public void ChangeVolume() {
-        volume = (volume + 1) % MAX_VOLUME;
+    public void ChangeVolume(int newVolume) {
+        // 10 mod 10 = 0 so add 1 to ge volume as max
+        volume = newVolume % (MAX_VOLUME + 1);
+
+        PlayerPrefs.SetInt(PLAYER_PREFS_SOUND_EFFECTS_VOLUME, volume);
+        PlayerPrefs.Save();
 
         OnVolumeChanged?.Invoke(this, EventArgs.Empty);
     }

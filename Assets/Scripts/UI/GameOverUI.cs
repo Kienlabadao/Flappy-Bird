@@ -1,19 +1,24 @@
-using System.Collections.Generic;
-using TMPro;
+using System;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class GameOverUI : MonoBehaviour {
-    [SerializeField] private TextMeshProUGUI scoreText;
-    [SerializeField] private TextMeshProUGUI bestScoreText;
-    [SerializeField] private Image medalImage;
-    [SerializeField] private List<MedalSO> medalSOList;
+    private enum State {
+        Inactive,
+        Animation,
+        Active,
+    }
+
+    [SerializeField] private GameOverStatsCardUI statsCardUI;
     [SerializeField] private Button restartButton;
     [SerializeField] private Button mainMenuButton;
+    [SerializeField] private float animationTimerMax = .7f;
+
+    private State state;
+    private float animationTimer;
+
 
     private void Awake() {
-        medalSOList.Sort((medalSO1, medalSO2) => medalSO1.minScore.CompareTo((medalSO2.minScore)));
-
         restartButton.onClick.AddListener(() => {
             SoundManager.Instance.PlayScreenSwooshSound();
 
@@ -22,12 +27,34 @@ public class GameOverUI : MonoBehaviour {
         mainMenuButton.onClick.AddListener(() => {
             SceneLoader.Load(SceneLoader.Scene.MainMenuScene);
         });
+
+        restartButton.Select();
     }
 
     private void Start() {
         GameManager.Instance.OnStateChanged += GameManager_OnStateChanged;
 
         Hide();
+    }
+
+    private void Update() {
+        switch (state) {
+            case State.Inactive:
+                break;
+            case State.Animation:
+                animationTimer -= Time.deltaTime;
+                if (animationTimer <= 0f) {
+                    state = State.Active;
+
+                    statsCardUI.Show(() => SetDisplayButton(true));
+                }
+
+                break;
+            case State.Active:
+                break;
+            default:
+                throw new NotImplementedException($"State {state} not implemented!");
+        }
     }
 
     private void OnDestroy() {
@@ -42,37 +69,25 @@ public class GameOverUI : MonoBehaviour {
         }
     }
 
-    private void UpdateVisual() {
-        int score = GameManager.Instance.GetScore();
-        int bestScore = GameManager.Instance.GetPreviousBestScore();
-        if (bestScore < score) {
-            bestScore = score;
-        }
-        MedalSO currentMedalSO = null;
-        foreach (MedalSO medalSO in medalSOList) {
-            if (score >= medalSO.minScore) {
-                currentMedalSO = medalSO;
-            } else {
-                break;
-            }
-        }
-
-        scoreText.text = score.ToString();
-        bestScoreText.text = bestScore.ToString();
-        if (currentMedalSO != null) {
-            medalImage.sprite = currentMedalSO.sprite;
-            medalImage.enabled = true;
-        } else {
-            medalImage.enabled = false;
-        }
+    private void SetDisplayButton(bool display) {
+        restartButton.gameObject.SetActive(display);
+        mainMenuButton.gameObject.SetActive(display);
     }
 
-    private void Show() {
+    public void Show() {
         gameObject.SetActive(true);
-        UpdateVisual();
+
+        animationTimer = animationTimerMax;
+        state = State.Animation;
+
+        SoundManager.Instance.PlayScreenSwooshSound();
     }
 
-    private void Hide() {
+    public void Hide() {
+        statsCardUI.Hide();
+        SetDisplayButton(false);
         gameObject.SetActive(false);
+
+        state = State.Inactive;
     }
 }

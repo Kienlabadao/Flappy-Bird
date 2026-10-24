@@ -11,4 +11,8 @@ public class PipeVisual : MonoBehaviour {
     private void Pipe_OnHeightChanged(object sender, Pipe.OnHeightChangedEventArgs e) {
         pipeSprite.size = new Vector2(pipeSprite.size.x, e.height);
     }
+
+    private void OnDestroy() {
+        pipe.OnHeightChanged -= Pipe_OnHeightChanged;
+    }
 }

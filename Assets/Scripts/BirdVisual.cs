@@ -15,6 +15,10 @@ public class BirdVisual : MonoBehaviour {
         bird.OnBirdCrashed += Bird_OnBirdCrashed;
     }
 
+    private void OnDestroy() {
+        bird.OnBirdCrashed -= Bird_OnBirdCrashed;
+    }
+
     private void Bird_OnBirdCrashed(object sender, System.EventArgs e) {
         animator.SetTrigger(CRASH);
     }
