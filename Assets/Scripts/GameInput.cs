@@ -1,7 +1,9 @@
 using System;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
-public class GameInput : MonoBehaviour {
+[AutoStaticsCleanup]
+public partial class GameInput : MonoBehaviour {
     public static GameInput Instance { get; private set; }
 
     public event EventHandler OnFlyAction;

@@ -37,7 +37,7 @@ public class MainGameUI : MonoBehaviour {
     }
 
     private void UpdateScoreText() {
-        scoreText.text = GameManager.Instance.GetScore().ToString();
+        scoreText.SetText("{0}", GameManager.Instance.GetScore());
     }
 
     public void Show() {

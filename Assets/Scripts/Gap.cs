@@ -1,5 +1,6 @@
 using UnityEngine;
 
+[RequireComponent(typeof(BoxCollider2D))]
 public class Gap : MonoBehaviour {
     private BoxCollider2D boxCollider2D;
 

@@ -1,5 +1,6 @@
 using UnityEngine;
 
+[RequireComponent(typeof(SpriteScroller))]
 public class Background : MonoBehaviour {
     private SpriteScroller spriteScroller;
 

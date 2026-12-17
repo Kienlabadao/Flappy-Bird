@@ -1,7 +1,9 @@
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.Pool;
 
-public class PipeManager : MonoBehaviour {
+[AutoStaticsCleanup]
+public partial class PipeManager : MonoBehaviour {
     public static PipeManager Instance { get; private set; }
 
     [SerializeField] private Transform pipeGroupPrefab;

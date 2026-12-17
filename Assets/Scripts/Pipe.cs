@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 
+[RequireComponent(typeof(BoxCollider2D))]
 public class Pipe : MonoBehaviour {
     public event EventHandler<OnHeightChangedEventArgs> OnHeightChanged;
     public class OnHeightChangedEventArgs : EventArgs {

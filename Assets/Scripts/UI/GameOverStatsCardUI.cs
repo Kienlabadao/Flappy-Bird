@@ -85,10 +85,10 @@ public class GameOverStatsCardUI : MonoBehaviour {
 
         if (newCurrentDisplayingScore > currentDisplayingScore) {
             currentDisplayingScore = newCurrentDisplayingScore;
-            scoreText.text = currentDisplayingScore.ToString();
+            scoreText.SetText("{0}", currentDisplayingScore);
 
             if (currentDisplayingScore > previousBestScore) {
-                bestScoreText.text = currentDisplayingScore.ToString();
+                bestScoreText.SetText("{0}", currentDisplayingScore);
             }
 
             if (currentDisplayingScore >= score) {
@@ -134,7 +134,7 @@ public class GameOverStatsCardUI : MonoBehaviour {
         }
 
         scoreText.text = "0";
-        bestScoreText.text = previousBestScore.ToString();
+        bestScoreText.SetText("{0}", previousBestScore);
         medalImage.gameObject.SetActive(false);
         newRecordImage.gameObject.SetActive(false);
     }

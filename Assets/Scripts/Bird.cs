@@ -1,7 +1,10 @@
 using System;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
-public class Bird : MonoBehaviour {
+[AutoStaticsCleanup]
+[RequireComponent(typeof(Rigidbody2D))]
+public partial class Bird : MonoBehaviour {
     public static Bird Instance { get; private set; }
 
     private const float FALL_ROTATION_ANGLE = -90f;

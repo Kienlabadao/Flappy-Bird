@@ -44,8 +44,14 @@ public class PipeGroup : MonoBehaviour {
 
     private void GameManager_OnStateChanged(object sender, EventArgs e) {
         if (!GameManager.Instance.IsGamePlaying()) {
-            pipeBottom?.DisableCollider();
-            pipeTop?.DisableCollider();
+            if (pipeBottom != null) {
+                pipeBottom.DisableCollider();
+            }
+
+            if (pipeTop != null) {
+                pipeTop.DisableCollider();
+            }
+
         }
     }
 
@@ -55,7 +61,7 @@ public class PipeGroup : MonoBehaviour {
 
         float gapSpawnPositionX = transform.position.x;
         float gapSpawnPositionY = pipeGroupBottomPositionY + pipeBottomHeight + (gapHeight / 2);
-        Vector2 gapPosition = new Vector2(gapSpawnPositionX, gapSpawnPositionY);
+        Vector2 gapPosition = new(gapSpawnPositionX, gapSpawnPositionY);
 
         SpawnPipeBottom(pipeBottomHeight);
         SpawnPipeTop(pipeTopHeight);
@@ -66,7 +72,7 @@ public class PipeGroup : MonoBehaviour {
     private void SpawnPipeBottom(float pipeHeight) {
         float spawnPositionX = transform.position.x;
         float spawnPositionY = pipeGroupBottomPositionY + (pipeHeight / 2);
-        Vector2 spawnPosition = new Vector2(spawnPositionX, spawnPositionY);
+        Vector2 spawnPosition = new(spawnPositionX, spawnPositionY);
 
         if (pipeBottom == null) {
             Transform pipeTransform = Instantiate(pipePrefab, transform);
@@ -78,7 +84,7 @@ public class PipeGroup : MonoBehaviour {
     private void SpawnPipeTop(float pipeHeight) {
         float spawnPositionX = transform.position.x;
         float spawnPositionY = pipeGroupTopPositionY - (pipeHeight / 2);
-        Vector2 spawnPosition = new Vector2(spawnPositionX, spawnPositionY);
+        Vector2 spawnPosition = new(spawnPositionX, spawnPositionY);
 
         if (pipeTop == null) {
             Transform pipeTransform = Instantiate(pipePrefab, transform);

@@ -1,5 +1,6 @@
 using UnityEngine;
 
+[RequireComponent(typeof(Animator))]
 public class BirdVisual : MonoBehaviour {
     private const string CRASH = "Crash";
 
