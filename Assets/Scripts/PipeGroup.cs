@@ -44,11 +44,11 @@ public class PipeGroup : MonoBehaviour {
 
     private void GameManager_OnStateChanged(object sender, EventArgs e) {
         if (!GameManager.Instance.IsGamePlaying()) {
-            if (pipeBottom != null) {
+            if (pipeBottom) {
                 pipeBottom.DisableCollider();
             }
 
-            if (pipeTop != null) {
+            if (pipeTop) {
                 pipeTop.DisableCollider();
             }
 
@@ -74,7 +74,7 @@ public class PipeGroup : MonoBehaviour {
         float spawnPositionY = pipeGroupBottomPositionY + (pipeHeight / 2);
         Vector2 spawnPosition = new(spawnPositionX, spawnPositionY);
 
-        if (pipeBottom == null) {
+        if (!pipeBottom) {
             Transform pipeTransform = Instantiate(pipePrefab, transform);
             pipeBottom = pipeTransform.GetComponent<Pipe>();
         }
@@ -86,7 +86,7 @@ public class PipeGroup : MonoBehaviour {
         float spawnPositionY = pipeGroupTopPositionY - (pipeHeight / 2);
         Vector2 spawnPosition = new(spawnPositionX, spawnPositionY);
 
-        if (pipeTop == null) {
+        if (!pipeTop) {
             Transform pipeTransform = Instantiate(pipePrefab, transform);
             pipeTop = pipeTransform.GetComponent<Pipe>();
         }

@@ -34,7 +34,7 @@ public partial class GameManager : MonoBehaviour {
     private bool isGamePaused = false;
 
     private void Awake() {
-        if (Instance != null) {
+        if (Instance) {
             Debug.LogError("There is more than one GameManager instance!");
         }
         Instance = this;

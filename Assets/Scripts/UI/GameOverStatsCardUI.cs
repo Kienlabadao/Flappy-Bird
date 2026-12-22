@@ -107,7 +107,7 @@ public class GameOverStatsCardUI : MonoBehaviour {
             }
         }
 
-        if (currentMedalSO != null) {
+        if (currentMedalSO) {
             medalImage.sprite = currentMedalSO.sprite;
             medalImage.gameObject.SetActive(true);
         } else {

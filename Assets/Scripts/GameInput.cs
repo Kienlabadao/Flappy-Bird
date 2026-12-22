@@ -12,7 +12,7 @@ public partial class GameInput : MonoBehaviour {
     private PlayerInputActions playerInputActions;
 
     private void Awake() {
-        if (Instance != null) {
+        if (Instance) {
             Debug.LogError("There is more than one GameInput instance!");
         }
         Instance = this;

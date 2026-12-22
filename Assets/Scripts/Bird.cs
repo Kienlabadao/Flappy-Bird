@@ -31,7 +31,7 @@ public partial class Bird : MonoBehaviour {
     private State state = State.Fly;
 
     private void Awake() {
-        if (Instance != null) {
+        if (Instance) {
             Debug.LogError("There is more than one Bird instance!");
         }
         Instance = this;

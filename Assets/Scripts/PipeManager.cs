@@ -25,7 +25,7 @@ public partial class PipeManager : MonoBehaviour {
     private ObjectPool<PipeGroup> pipeGroupPool;
 
     private void Awake() {
-        if (Instance != null) {
+        if (Instance) {
             Debug.LogError("There is more than one PipeManager instance!");
         }
         Instance = this;
